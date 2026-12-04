@@ -4,15 +4,20 @@
 #### This iOS application is a simple delivery app built with MVVM architecture. It uses Alamofire for networking and RxSwift for reactive programming. 
 
 ## 🍔 🍟 Technologies Used
-- Alamofire
 - MVVM
-- UIKit
-- Alamofire
+- UIKit · SnapKit
 - RxSwift
+- Alamofire
 - MapKit
-- Notification
+- Notifications
   
-## 🔗 Link
+## Features
+- Product list and basket
+- Map view (MapKit)
+- Notifications
+- Reactive data flow with RxSwift
+
+## 🔗 Demo video
 
 https://youtu.be/p5ka19n1ljM
 
